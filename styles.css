@@ -1,0 +1,674 @@
+/* ==========================================================================
+   HARSHIT — CLASSIC VIM PORTFOLIO STYLESHEET
+   6 Built-in Themes, Dynamic Buffer Tabs, Drag-and-Drop & Modal Cursor
+   ========================================================================== */
+
+:root,
+[data-theme="gruvbox"] {
+    --bg: #282828;
+    --bg-alt: #1d2021;
+    --bg-highlight: #32302f;
+    --bg-selection: #504945;
+    --border: #3c3836;
+    --fg: #ebdbb2;
+    --fg-muted: #928374;
+    --gutter-fg: #7c6f64;
+    --gutter-active: #fabd2f;
+    --ascii: #8ec07c;
+    --accent: #fe8019;
+    --link: #83a598;
+    --link-hover: #fabd2f;
+    --mode-normal-bg: #a89984;
+    --mode-normal-fg: #1d2021;
+    --mode-insert-bg: #83a598;
+    --mode-insert-fg: #1d2021;
+    --mode-visual-bg: #fe8019;
+    --mode-visual-fg: #1d2021;
+    --mode-cmd-bg: #b8bb26;
+    --mode-cmd-fg: #1d2021;
+    --cursor-bg: #ebdbb2;
+    --cursor-fg: #282828;
+    --search-bg: #fabd2f;
+    --search-fg: #1d2021;
+}
+
+[data-theme="nord"] {
+    --bg: #2e3440;
+    --bg-alt: #242933;
+    --bg-highlight: #3b4252;
+    --bg-selection: #434c5e;
+    --border: #4c566a;
+    --fg: #eceff4;
+    --fg-muted: #7b88a1;
+    --gutter-fg: #616e88;
+    --gutter-active: #88c0d0;
+    --ascii: #8fbcbb;
+    --accent: #81a1c1;
+    --link: #88c0d0;
+    --link-hover: #ebcb8b;
+    --mode-normal-bg: #81a1c1;
+    --mode-normal-fg: #2e3440;
+    --mode-insert-bg: #a3be8c;
+    --mode-insert-fg: #2e3440;
+    --mode-visual-bg: #b48ead;
+    --mode-visual-fg: #2e3440;
+    --mode-cmd-bg: #ebcb8b;
+    --mode-cmd-fg: #2e3440;
+    --cursor-bg: #eceff4;
+    --cursor-fg: #2e3440;
+    --search-bg: #ebcb8b;
+    --search-fg: #2e3440;
+}
+
+[data-theme="dracula"] {
+    --bg: #282a36;
+    --bg-alt: #1e1f29;
+    --bg-highlight: #343746;
+    --bg-selection: #44475a;
+    --border: #44475a;
+    --fg: #f8f8f2;
+    --fg-muted: #6272a4;
+    --gutter-fg: #6272a4;
+    --gutter-active: #ff79c6;
+    --ascii: #50fa7b;
+    --accent: #bd93f9;
+    --link: #8be9fd;
+    --link-hover: #ffb86c;
+    --mode-normal-bg: #bd93f9;
+    --mode-normal-fg: #282a36;
+    --mode-insert-bg: #50fa7b;
+    --mode-insert-fg: #282a36;
+    --mode-visual-bg: #ffb86c;
+    --mode-visual-fg: #282a36;
+    --mode-cmd-bg: #ff79c6;
+    --mode-cmd-fg: #282a36;
+    --cursor-bg: #f8f8f2;
+    --cursor-fg: #282a36;
+    --search-bg: #f1fa8c;
+    --search-fg: #282a36;
+}
+
+[data-theme="monokai"] {
+    --bg: #272822;
+    --bg-alt: #1e1f1c;
+    --bg-highlight: #3e3d32;
+    --bg-selection: #49483e;
+    --border: #3e3d32;
+    --fg: #f8f8f2;
+    --fg-muted: #75715e;
+    --gutter-fg: #75715e;
+    --gutter-active: #e6db74;
+    --ascii: #a6e22e;
+    --accent: #f92672;
+    --link: #66d9ef;
+    --link-hover: #fd971f;
+    --mode-normal-bg: #a6e22e;
+    --mode-normal-fg: #272822;
+    --mode-insert-bg: #66d9ef;
+    --mode-insert-fg: #272822;
+    --mode-visual-bg: #fd971f;
+    --mode-visual-fg: #272822;
+    --mode-cmd-bg: #f92672;
+    --mode-cmd-fg: #f8f8f2;
+    --cursor-bg: #f8f8f2;
+    --cursor-fg: #272822;
+    --search-bg: #e6db74;
+    --search-fg: #272822;
+}
+
+[data-theme="solarized-light"] {
+    --bg: #fdf6e3;
+    --bg-alt: #eee8d5;
+    --bg-highlight: #f5efdc;
+    --bg-selection: #e4ddc8;
+    --border: #d5ccb4;
+    --fg: #586e75;
+    --fg-muted: #93a1a1;
+    --gutter-fg: #93a1a1;
+    --gutter-active: #cb4b16;
+    --ascii: #2aa198;
+    --accent: #268bd2;
+    --link: #268bd2;
+    --link-hover: #d33682;
+    --mode-normal-bg: #268bd2;
+    --mode-normal-fg: #fdf6e3;
+    --mode-insert-bg: #859900;
+    --mode-insert-fg: #fdf6e3;
+    --mode-visual-bg: #cb4b16;
+    --mode-visual-fg: #fdf6e3;
+    --mode-cmd-bg: #6c71c4;
+    --mode-cmd-fg: #fdf6e3;
+    --cursor-bg: #586e75;
+    --cursor-fg: #fdf6e3;
+    --search-bg: #b58900;
+    --search-fg: #fdf6e3;
+}
+
+[data-theme="matrix"] {
+    --bg: #050a06;
+    --bg-alt: #020503;
+    --bg-highlight: #0b190e;
+    --bg-selection: #123319;
+    --border: #143d1d;
+    --fg: #33ff66;
+    --fg-muted: #1b8a37;
+    --gutter-fg: #18702e;
+    --gutter-active: #99ffbb;
+    --ascii: #33ff66;
+    --accent: #99ffbb;
+    --link: #7aff9e;
+    --link-hover: #ffffff;
+    --mode-normal-bg: #33ff66;
+    --mode-normal-fg: #050a06;
+    --mode-insert-bg: #99ffbb;
+    --mode-insert-fg: #050a06;
+    --mode-visual-bg: #1fbf47;
+    --mode-visual-fg: #050a06;
+    --mode-cmd-bg: #33ff66;
+    --mode-cmd-fg: #050a06;
+    --cursor-bg: #33ff66;
+    --cursor-fg: #050a06;
+    --search-bg: #99ffbb;
+    --search-fg: #050a06;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family:
+        "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo,
+        Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+}
+
+.vim-app {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    overflow: hidden;
+    background-color: var(--bg);
+    color: var(--fg);
+}
+
+/* ==========================================================================
+   TOP TABLINE
+   ========================================================================== */
+.vim-tabline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    background-color: var(--bg-alt);
+    border-bottom: 1px solid var(--border);
+    min-height: 34px;
+    padding: 0 0.5rem;
+    flex-shrink: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.vim-tabline::-webkit-scrollbar {
+    display: none;
+}
+
+.vim-tabline__left {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.vim-tabs {
+    display: flex;
+    align-items: stretch;
+    gap: 2px;
+}
+
+.vim-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: transparent;
+    color: var(--fg-muted);
+    border: none;
+    border-right: 1px solid var(--border);
+    padding: 0.42rem 0.7rem;
+    font-family: inherit;
+    font-size: 0.81rem;
+    cursor: pointer;
+    white-space: nowrap;
+    transition:
+        background-color 120ms ease,
+        color 120ms ease;
+}
+.vim-tab:hover {
+    background-color: var(--bg-highlight);
+    color: var(--fg);
+}
+.vim-tab.is-active {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-weight: 700;
+    box-shadow: inset 0 2px 0 var(--accent);
+}
+.vim-tab__idx {
+    color: var(--accent);
+    font-size: 0.74rem;
+}
+.vim-tab__mod {
+    color: var(--accent);
+    font-weight: 700;
+}
+.vim-tab__close {
+    margin-left: 0.25rem;
+    padding: 0 0.25rem;
+    border-radius: 3px;
+    color: var(--fg-muted);
+    font-size: 0.78rem;
+    line-height: 1.2;
+}
+.vim-tab__close:hover {
+    background-color: var(--bg-selection);
+    color: var(--fg);
+}
+
+.vim-tab-action {
+    background: var(--bg);
+    color: var(--fg-muted);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.2rem 0.52rem;
+    font-family: inherit;
+    font-size: 0.76rem;
+    cursor: pointer;
+    white-space: nowrap;
+    transition:
+        border-color 120ms ease,
+        color 120ms ease;
+}
+.vim-tab-action:hover {
+    border-color: var(--accent);
+    color: var(--fg);
+}
+
+.vim-tabline__controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.theme-picker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.18rem 0.45rem;
+    font-size: 0.78rem;
+}
+.theme-picker__label {
+    color: var(--accent);
+}
+.theme-picker select {
+    background: transparent;
+    color: var(--fg);
+    border: none;
+    font-family: inherit;
+    font-size: 0.78rem;
+    cursor: pointer;
+    outline: none;
+}
+.theme-picker select option {
+    background: var(--bg-alt);
+    color: var(--fg);
+}
+
+.hire-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.22rem 0.55rem;
+    border-radius: 4px;
+    background: var(--mode-cmd-bg);
+    color: var(--mode-cmd-fg);
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.hire-pill:hover {
+    opacity: 0.9;
+}
+
+/* ==========================================================================
+   EDITOR WORKSPACE & DRAG-DROP OVERLAY
+   ========================================================================== */
+.vim-workspace {
+    position: relative;
+    flex: 1 1 auto;
+    overflow: auto;
+    outline: none;
+    padding: 0.65rem 0 2rem;
+    cursor: text;
+}
+
+.vim-drop-overlay {
+    position: fixed;
+    inset: 34px 0 52px 0;
+    z-index: 500;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.68);
+    backdrop-filter: blur(4px);
+    pointer-events: none;
+}
+.vim-drop-overlay.is-visible {
+    display: flex;
+}
+.vim-drop-overlay__box {
+    border: 2px dashed var(--accent);
+    background: var(--bg-alt);
+    color: var(--fg);
+    padding: 1.5rem 2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.vim-hidden-input {
+    position: fixed;
+    top: -100px;
+    left: -100px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.vim-editor {
+    min-width: max-content;
+    padding-right: 1.5rem;
+}
+
+.vim-noscript {
+    padding: 1.5rem;
+    max-width: 65ch;
+    white-space: normal;
+}
+.vim-noscript a {
+    color: var(--link);
+}
+
+.vim-line {
+    display: flex;
+    align-items: baseline;
+    min-height: 1.45em;
+    padding: 0 0.75rem 0 0;
+}
+.vim-line.is-current-line {
+    background-color: var(--bg-highlight);
+}
+.vim-line.is-visual-line {
+    background-color: var(--bg-selection);
+}
+
+.vim-gutter {
+    display: inline-block;
+    width: 4.2ch;
+    padding-right: 1.2ch;
+    text-align: right;
+    color: var(--gutter-fg);
+    user-select: none;
+    flex-shrink: 0;
+}
+.vim-line.is-current-line .vim-gutter {
+    color: var(--gutter-active);
+    font-weight: 700;
+}
+.vim-gutter--hidden {
+    width: 1.5ch;
+    color: transparent;
+}
+
+.vim-content {
+    white-space: pre;
+    color: var(--fg);
+}
+.vim-content--box {
+    color: var(--ascii);
+}
+.vim-content--tilde {
+    color: var(--gutter-fg);
+    user-select: none;
+}
+
+/* Inline Clickable Links inside Vim Buffers */
+.vim-link {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    cursor: pointer;
+}
+.vim-link:hover {
+    color: var(--link-hover);
+}
+
+/* Search & Visual Range Highlights */
+.vim-search-hit {
+    background-color: var(--search-bg);
+    color: var(--search-fg);
+}
+.vim-visual-span {
+    background-color: var(--bg-selection);
+}
+
+/* Authentic Vim Modal Cursor */
+.vim-cursor {
+    display: inline-block;
+    background-color: var(--cursor-bg);
+    color: var(--cursor-fg);
+    min-width: 1ch;
+    animation: vimBlink 1.1s steps(1, end) infinite;
+}
+.vim-cursor--insert {
+    background-color: transparent;
+    color: inherit;
+    box-shadow: inset 2px 0 0 var(--mode-insert-bg);
+    animation: vimBlinkBar 0.9s steps(1, end) infinite;
+}
+.vim-cursor--replace {
+    background-color: transparent;
+    color: inherit;
+    box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+@keyframes vimBlink {
+    0%,
+    55% {
+        background-color: var(--cursor-bg);
+        color: var(--cursor-fg);
+    }
+    56%,
+    100% {
+        background-color: transparent;
+        color: inherit;
+    }
+}
+
+@keyframes vimBlinkBar {
+    0%,
+    55% {
+        box-shadow: inset 2px 0 0 var(--mode-insert-bg);
+    }
+    56%,
+    100% {
+        box-shadow: none;
+    }
+}
+
+/* ==========================================================================
+   MOBILE TOUCH QUICKBAR
+   ========================================================================== */
+.vim-quickbar {
+    display: none;
+    gap: 0.35rem;
+    padding: 0.35rem 0.5rem;
+    background: var(--bg-alt);
+    border-top: 1px solid var(--border);
+    overflow-x: auto;
+    flex-shrink: 0;
+}
+.vim-quickbar button {
+    background: var(--bg-highlight);
+    color: var(--fg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.3rem 0.6rem;
+    font-family: inherit;
+    font-size: 0.78rem;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.vim-quickbar button:active {
+    background: var(--accent);
+    color: var(--bg);
+}
+
+/* ==========================================================================
+   BOTTOM STATUSLINE & COMMAND LINE
+   ========================================================================== */
+.vim-bottom {
+    flex-shrink: 0;
+    background-color: var(--bg-alt);
+    border-top: 1px solid var(--border);
+}
+
+.vim-statusline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-highlight);
+    font-size: 0.78rem;
+    min-height: 24px;
+}
+
+.vim-statusline__left,
+.vim-statusline__right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.vim-mode-pill {
+    padding: 0.15rem 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    background-color: var(--mode-normal-bg);
+    color: var(--mode-normal-fg);
+}
+.vim-mode-pill[data-mode="INSERT"] {
+    background-color: var(--mode-insert-bg);
+    color: var(--mode-insert-fg);
+}
+.vim-mode-pill[data-mode="VISUAL"],
+.vim-mode-pill[data-mode="V-LINE"] {
+    background-color: var(--mode-visual-bg);
+    color: var(--mode-visual-fg);
+}
+.vim-mode-pill[data-mode="COMMAND"],
+.vim-mode-pill[data-mode="SEARCH"] {
+    background-color: var(--mode-cmd-bg);
+    color: var(--mode-cmd-fg);
+}
+
+.vim-git-pill {
+    color: var(--accent);
+    font-weight: 600;
+}
+.vim-file-info {
+    color: var(--fg);
+    font-weight: 600;
+}
+
+.vim-statusline__right {
+    padding-right: 0.65rem;
+    color: var(--fg-muted);
+}
+#vimCursorPos {
+    color: var(--fg);
+    font-weight: 600;
+}
+
+.vim-cmdline-bar {
+    display: flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 0.2rem 0.65rem;
+    background-color: var(--bg-alt);
+    font-size: 0.82rem;
+}
+
+.vim-cmdline-prefix {
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 2px;
+}
+
+.vim-cmdline-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--fg);
+    font-family: inherit;
+    font-size: 0.82rem;
+}
+.vim-cmdline-input.is-hidden {
+    display: none;
+}
+
+.vim-message {
+    color: var(--fg-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.vim-message strong {
+    color: var(--fg);
+}
+.vim-message.is-error {
+    color: #fb4934;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    html,
+    body {
+        font-size: 12.5px;
+    }
+    .vim-quickbar {
+        display: flex;
+    }
+    .hide-xs {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .vim-cursor,
+    .vim-cursor--insert {
+        animation: none;
+    }
+}

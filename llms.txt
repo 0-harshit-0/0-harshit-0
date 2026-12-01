@@ -1,0 +1,80 @@
+# Harshit — Full-Stack Engineer
+
+> Freelance Full-Stack Software Engineer with 4+ years of hands-on experience architecting, building, and deploying scalable web applications, browser extensions, real-time WebSocket platforms, and 24/7 data scraping and automation systems.
+
+Harshit (`0-harshit-0` / `harshits`) is an independent full-stack engineer specializing in end-to-end product engineering—combining modern front-end UI/UX and web-based animation with backend API architecture, computer networking, and cybersecurity. His personal website (`https://0-harshit-0.github.io/`) is built as an interactive, modal Vim text editor that fetches its Markdown buffers live from GitHub.
+
+## Live Markdown Buffers
+
+- [About Buffer (Raw Markdown)](https://raw.githubusercontent.com/0-harshit-0/0-harshit-0/main/blogs/about.md): Professional summary, 4+ years of full-stack experience, core technical expertise, and service deliverables.
+- [Projects Buffer (Raw Markdown)](https://raw.githubusercontent.com/0-harshit-0/0-harshit-0/main/blogs/projects.md): Actively maintained Chrome/Firefox extensions, production web apps, APIs, and archived GitHub experiments.
+- [Skills Buffer (Raw Markdown)](https://raw.githubusercontent.com/0-harshit-0/0-harshit-0/main/blogs/skills.md): Categorized programming languages, frontend/backend frameworks, databases, cloud DevOps, and testing tools.
+- [Profiles Buffer (Raw Markdown)](https://raw.githubusercontent.com/0-harshit-0/0-harshit-0/main/blogs/profiles.md): Verified developer, freelance, and community profiles across GitHub, Upwork, LinkedIn, HackerRank, Discord, and Steam.
+- [Games Buffer (Raw Markdown)](https://raw.githubusercontent.com/0-harshit-0/0-harshit-0/main/blogs/games.md): Strategy, board, action, racing, and simulation games Harshit plays off-duty.
+
+## Core Services & Deliverables
+
+- **Front-End Development**: Responsive, high-performance web applications with custom UI/UX, interactive HTML5 Canvas/SVG animations, and accessible, SEO-optimized architectures built with React.js, Next.js, Tailwind CSS, and semantic HTML5/CSS3.
+- **Back-End Development**: Scalable REST and event-driven APIs, server infrastructure, payment integrations, and high-throughput database architectures using Node.js, Express.js, Python, Flask, FastAPI, PHP, Firebase, and AWS.
+- **Real-Time & Interactive Solutions**: Low-latency WebSocket applications for instant communication, live telemetry dashboards, multiplayer mechanics, and browser-based games.
+- **Automation & Integration**: Cross-browser extensions (Chrome & Firefox), Progressive Web Apps (PWAs), AI integrations, Selenium automation workflows, and reliable 24/7 data scraping and monitoring pipelines.
+
+## Technical Expertise & Stack
+
+- **Languages**: JavaScript (ES6+), TypeScript, Python, Go, PHP, HTML5, CSS3
+- **Frontend & Design**: React.js, Next.js, Tailwind CSS, WordPress, Webpack, Figma
+- **Backend & APIs**: Node.js, Express.js, Flask, FastAPI, Discord API, WebSockets, Payment Gateways
+- **Databases & BaaS**: PostgreSQL, MySQL, MongoDB, Redis, Firebase
+- **DevOps & Cloud**: AWS, Docker, Linux, Git
+- **Testing & Automation**: Selenium, Cypress, Jest
+- **Specialized Domains**: Computer Networking, Cybersecurity, Web-Based Animation, AI Integration, Browser Extensions, PWAs, 24/7 Web Scraping & Monitoring
+
+## Public Builds & Browser Extensions
+
+- [Profile Analyzer (Chrome Extension)](https://chromewebstore.google.com/detail/profile-analyzer/lholbbbmjjopkapgmffgmcddoapodnon?hl=en): Instant profile insights and analytics directly inside the browser.
+- [Vibe Change (Chrome Extension)](https://chromewebstore.google.com/detail/vibe-change/jbnipplomeajlfnomihnjggafelfpegh?hl=en): Restyles and shifts the visual aesthetic of any active webpage.
+- [GMS / GeoHarvest (Firefox Add-on)](https://addons.mozilla.org/en-US/firefox/addon/geoharvest/): Collects and exports structured map and business location listings (400+ active users, 4.5-star rating).
+- [Hidden Eye (Chrome Extension)](https://chromewebstore.google.com/detail/hidden-eye/gonabakinkhgeojpnkhhholbjpajbiec?hl=en): Discreet page visibility and browser privacy guard extension (800+ active users).
+- [Eye Comfort (Chrome Extension)](https://chromewebstore.google.com/detail/eye-comfort/dghfihdmhcceodeojmakgjjocfojecao): Customizable warm screen tint and blue-light filter for eye relief (230+ active users).
+- [ProXY (Chrome Extension)](https://chromewebstore.google.com/detail/proxy/gakgnbapjbhdmppaoekppfbfiidfoica?hl=en): One-click proxy profile switcher for rapid network routing (100+ active users).
+- [The Butler (Chrome Extension)](https://chromewebstore.google.com/detail/the-butler/ofhbabpnimjilafpndpcpmfpmlfjllip?hl=en): Lightweight browser utility for everyday quick actions (10+ active users).
+- [Mail Scout (Chrome Extension)](https://chromewebstore.google.com/detail/mail-scout/ejjmnbebiklfmikcdnkkllanlejajnih?hl=en): Detects and extracts email addresses from active web pages (10+ active users).
+- [Lunar Snapshot](https://lunar-calendar-laeb.onrender.com/info): Real-time moon phase tracker, illumination telemetry, and lunar calendar guide.
+- [Dead's Wisdom](http://dead-wisdom.web.app/): Archival intelligence web application.
+- [Tech Trivia API](https://stuff.0harshit0.com/trivia): Public JSON API endpoint serving programming and computer science trivia prompts.
+- [PaperOnWall](https://paper-on-wall.web.app/): Curated desktop and mobile wallpaper showcase web application.
+- [Ghost Dump](https://ghost-dump.vercel.app/): Zero-authentication HTTP request bin and webhook inspection service.
+
+## Open-Source Repositories & Experiments
+
+- [Bookmarklet Collection](https://github.com/0-harshit-0/Bookmarklets): Mini JavaScript bookmarklets for instant in-browser utilities and DOM tweaks.
+- [Landscape Generation](https://github.com/0-harshit-0/terrain-and-landscape-generation): Procedural terrain and heightmap rendering experiments.
+- [Utility-HTML5Canvas](https://github.com/0-harshit-0/Utility-HTML5Canvas): Reusable 2D drawing, physics, and animation helpers for HTML5 Canvas.
+- [Packet Capture](https://github.com/0-harshit-0/packet-capture): Low-level network packet sniffer and traffic inspector built with Python and libpcap.
+- [Center of Mass](https://github.com/0-harshit-0/center-of-mass): Computes pixel-weighted visual centroids of images.
+- [Boids](https://github.com/0-harshit-0/Boids): Emergent flocking simulation implementing separation, alignment, and cohesion rules.
+- [L-System](https://github.com/0-harshit-0/L-System): Lindenmayer system fractal plant and organic growth generator.
+- [Recursive](https://github.com/0-harshit-0/Recursive): Visual recursion algorithms and geometric pattern demonstrations.
+- [Marching Squares](https://github.com/0-harshit-0/marching-squares): Contour line and isoline mesh generation algorithm visualizer.
+- [Cryptic Image Steganography](https://github.com/0-harshit-0/Cryptic-ImageSteganography): Client-side security tool to hide and extract encrypted messages inside image pixel channels.
+- [Indie Game Lounge](https://github.com/0-harshit-0/Indie-Game-Lounge): Progressive Web App hub for browser-native indie games, multiplayer Tambola, and pathfinding visualizers.
+- [GitDiff](https://github.com/0-harshit-0/gitdiff): Clean diff comparison utility for tracking repository changes.
+- [Tom Riddle Diary](https://github.com/0-harshit-0/Tom-Marvolo-Riddle): Interactive conversational diary web experience.
+- [RSS Tracker Discord Bot](https://github.com/0-harshit-0/RSS-Tracker): Automated Discord bot delivering real-time RSS feed notifications.
+
+## Verified Profiles & Hiring Channels
+
+- [Upwork (Primary Freelance Hiring)](https://www.upwork.com/freelancers/~0176e6bae15473d94f): Verified freelancer profile (`harshits`) with client contract history and direct project inquiries.
+- [GitHub](https://github.com/0-harshit-0): Open-source repositories, source markdown buffers, and active code contributions (`/0-harshit-0`).
+- [LinkedIn](https://www.linkedin.com/in/0-hs-0/): Professional network and career background (`/in/0-hs-0`).
+- [HackerRank](https://www.hackerrank.com/profile/0_harshit_0): Algorithmic problem-solving and coding assessments (`/0_harshit_0`).
+- [Discord](https://discord.gg/ZQU8J8R8Tt): Community server and direct developer chat (`/PsychoRipper`).
+- [Steam](https://steamcommunity.com/id/psychoripp3r/): Gaming profile (`/psychoripp3r`).
+
+## Off-Duty Interests & Games
+
+- **Strategy**: Rome: Total War, Age of Empires, Clash Royale
+- **Board**: Chess
+- **Action**: Assassin's Creed
+- **Racing**: Need for Speed: Most Wanted
+- **Simulation**: Game Dev Story
