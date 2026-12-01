@@ -14,12 +14,17 @@
 └──────────────────────────────────────────────────────────────┘
 ┌─────────────────────┐  ┌─────────────────────────────────────┐
 │ NAV                 │  │ Latest posts                        │
-├─────────────────────┤  │ - <a href="/games.md">Games I play</a>                      │
-│  <a href="/blogs/about.md">About me</a>           │  │                                     │
-│  <a href="/blogs/profiles.md">My other profiles</a>  │  │                                     │
-│  <a href="/blogs/games.md">Games I play</a>       │  └─────────────────────────────────────┘
-│                     │
+├─────────────────────┤  │ - <a href="/blogs/projects.md">Projects</a>                          │
+│  <a href="/blogs/html.md">HTML</a>               │  │ - <a href="/blogs/skills.md">Skills</a>                            │
+│  <a href="/blogs/pyqt.md">PyQt</a>               │  └─────────────────────────────────────┘
 └─────────────────────┘
+┌──────────────────────────────────────────────────────────────┐
+│ PERSONAL                                                     │
+├──────────────────────────────────────────────────────────────┤
+│  * <a href="/blogs/about.md">About me</a>                * <a href="/blogs/projects.md">Projects</a>                        │
+│  * <a href="/blogs/profiles.md">My other profiles</a>       * <a href="/blogs/skills.md">Skills</a>                          │
+│  * <a href="/blogs/games.md">Games I play</a>                                              │
+└──────────────────────────────────────────────────────────────┘
 ┌──────────────────────────────────────────────────────────────┐
 │    v          /\                  v            _.-._         │
 │         /\   /  \    _   _              /\   .' (*) '.       │
