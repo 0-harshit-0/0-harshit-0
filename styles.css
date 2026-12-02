@@ -1,6 +1,6 @@
 /* ==========================================================================
-   HARSHIT — CLASSIC VIM PORTFOLIO STYLESHEET
-   6 Built-in Themes, Dynamic Buffer Tabs, Drag-and-Drop & Modal Cursor
+   HARSHIT — CLASSIC VIM PORTFOLIO STYLESHEET (CENTERED LAYOUT)
+   6 Built-in Themes, Centered Buffer Canvas, Drag-and-Drop & Modal Cursor
    ========================================================================== */
 
 :root,
@@ -203,17 +203,17 @@ body {
 }
 
 /* ==========================================================================
-   TOP TABLINE
+   TOP TABLINE (CENTERED ON DESKTOP)
    ========================================================================== */
 .vim-tabline {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 0.5rem;
+    justify-content: center;
+    gap: 1.25rem;
     background-color: var(--bg-alt);
     border-bottom: 1px solid var(--border);
-    min-height: 34px;
-    padding: 0 0.5rem;
+    min-height: 36px;
+    padding: 0 0.75rem;
     flex-shrink: 0;
     overflow-x: auto;
     scrollbar-width: none;
@@ -250,6 +250,9 @@ body {
     transition:
         background-color 120ms ease,
         color 120ms ease;
+}
+.vim-tab:first-child {
+    border-left: 1px solid var(--border);
 }
 .vim-tab:hover {
     background-color: var(--bg-highlight);
@@ -352,20 +355,20 @@ body {
 }
 
 /* ==========================================================================
-   EDITOR WORKSPACE & DRAG-DROP OVERLAY
+   EDITOR WORKSPACE & CENTERED BUFFER CANVAS
    ========================================================================== */
 .vim-workspace {
     position: relative;
     flex: 1 1 auto;
     overflow: auto;
     outline: none;
-    padding: 0.65rem 0 2rem;
+    padding: 1.25rem 1rem 2rem;
     cursor: text;
 }
 
 .vim-drop-overlay {
     position: fixed;
-    inset: 34px 0 52px 0;
+    inset: 36px 0 52px 0;
     z-index: 500;
     display: none;
     align-items: center;
@@ -398,13 +401,16 @@ body {
 }
 
 .vim-editor {
-    min-width: max-content;
+    width: fit-content;
+    min-width: min(100%, 74ch);
+    margin: 0 auto;
     padding-right: 1.5rem;
 }
 
 .vim-noscript {
     padding: 1.5rem;
     max-width: 65ch;
+    margin: 0 auto;
     white-space: normal;
 }
 .vim-noscript a {
@@ -523,6 +529,7 @@ body {
    ========================================================================== */
 .vim-quickbar {
     display: none;
+    justify-content: center;
     gap: 0.35rem;
     padding: 0.35rem 0.5rem;
     background: var(--bg-alt);
@@ -547,7 +554,7 @@ body {
 }
 
 /* ==========================================================================
-   BOTTOM STATUSLINE & COMMAND LINE
+   BOTTOM STATUSLINE & COMMAND LINE (CENTERED ON DESKTOP)
    ========================================================================== */
 .vim-bottom {
     flex-shrink: 0;
@@ -557,11 +564,13 @@ body {
 
 .vim-statusline {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+    gap: 2.5rem;
     background-color: var(--bg-highlight);
     font-size: 0.78rem;
     min-height: 24px;
+    padding: 0 0.75rem;
 }
 
 .vim-statusline__left,
@@ -603,7 +612,6 @@ body {
 }
 
 .vim-statusline__right {
-    padding-right: 0.65rem;
     color: var(--fg-muted);
 }
 #vimCursorPos {
@@ -613,9 +621,10 @@ body {
 
 .vim-cmdline-bar {
     display: flex;
+    justify-content: center;
     align-items: center;
     min-height: 28px;
-    padding: 0.2rem 0.65rem;
+    padding: 0.2rem 0.75rem;
     background-color: var(--bg-alt);
     font-size: 0.82rem;
 }
@@ -627,7 +636,8 @@ body {
 }
 
 .vim-cmdline-input {
-    flex: 1;
+    width: min(68ch, 85vw);
+    flex: 0 1 auto;
     background: transparent;
     border: none;
     outline: none;
@@ -653,13 +663,29 @@ body {
     font-weight: 700;
 }
 
+@media (max-width: 960px) {
+    .vim-tabline {
+        justify-content: space-between;
+    }
+}
+
 @media (max-width: 768px) {
     html,
     body {
         font-size: 12.5px;
     }
+    .vim-workspace {
+        padding: 0.65rem 0 2rem;
+    }
     .vim-quickbar {
         display: flex;
+    }
+    .vim-statusline {
+        justify-content: space-between;
+        gap: 0.75rem;
+    }
+    .vim-cmdline-bar {
+        justify-content: flex-start;
     }
     .hide-xs {
         display: none;
