@@ -12,7 +12,7 @@ I'm a Full-Stack Engineer with 4+ years of experience creating and deploying sof
 <!--- :chains: Dapps using solidity, web3.js, remix, etc.-->
 
 ### Skills
-![Skills](https://skillicons.dev/icons?i=html,css,js,python,golang,php,tailwind,react,next,ts,nodejs,express,flask,fastapi,wordpress,webpack,selenium,cypress,jest,mongodb,mysql,postgres,redis,firebase,aws,docker,linux,figma,git,discord)
+![Skills](https://skillicons.dev/icons?i=html,css,js,python,golang,php,tailwind,react,next,ts,nodejs,express,flask,fastapi,wordpress,webpack,selenium,cypress,jest,mongodb,mysql,postgres,redis,cloudflare,firebase,aws,docker,linux,figma,git,discord)
 
 
 
